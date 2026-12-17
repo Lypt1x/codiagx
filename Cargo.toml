@@ -1,0 +1,12 @@
+[package]
+name = "codex-trace"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "monitor_hook"
+crate-type = ["cdylib"]
+
+[[bin]]
+name = "trace_codex"
+path = "src/main.rs"
